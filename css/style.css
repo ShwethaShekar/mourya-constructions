@@ -1,54 +1,537 @@
-.logo-svg {
-    width: 250px;
-    height: auto;
+
+/* ========================================
+   MOURYA CONSTRUCTIONS - MAIN STYLESHEET
+======================================== */
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
     display: block;
 }
 
-@media (max-width: 480px) {
-    .logo-svg {
-        width: 190px;
-    }
+a {
+    text-decoration: none;
 }
+
+/* ========================================
+   NAVIGATION BAR
+======================================== */
+
+.navbar {
+    background-color: #ffffff;
+    padding: 15px 25px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.10);
+}
+
+.navbar-brand img {
+    width: 110px;
+    height: auto;
+    object-fit: contain;
+}
+
+.navbar-nav .nav-link {
+    color: #123f63 !important;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 12px 18px !important;
+    transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #f0a500 !important;
+}
+
+.navbar-toggler {
+    border: 1px solid #ccc;
+    padding: 10px 14px;
+}
+
+/* ========================================
+   HERO SECTION
+======================================== */
+
 .hero-section {
     min-height: 70vh;
     padding: 80px 0;
 
-    background-image:
+    background:
         linear-gradient(
-            rgba(0, 0, 0, 0.65),
-            rgba(0, 0, 0, 0.65)
+            rgba(0, 35, 65, 0.70),
+            rgba(0, 35, 65, 0.70)
         ),
-        url("https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1800&q=85");
+        url("../1000105447.png");
 
     background-size: cover;
     background-position: center;
+    background-repeat: no-repeat;
 
     display: flex;
     align-items: center;
+    color: white;
 }
 
+.hero-section h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero-section p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.hero-section .btn {
+    padding: 13px 30px;
+    font-weight: 600;
+    border-radius: 5px;
+}
+
+/* ========================================
+   SECTION HEADINGS
+======================================== */
+
+section {
+    padding: 70px 0;
+}
+
+section h2 {
+    color: #103f63;
+    font-size: 36px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    text-align: center;
+    color: #777;
+    font-size: 18px;
+    margin-bottom: 45px;
+}
+
+/* ========================================
+   ABOUT SECTION
+======================================== */
+
+.about-section {
+    background-color: #ffffff;
+}
+
+.about-section img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+.about-section p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* ========================================
+   SERVICES SECTION
+======================================== */
+
+.service-card {
+    background: #ffffff;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 10px;
+    height: 100%;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.service-card i {
+    font-size: 45px;
+    color: #f0a500;
+    margin-bottom: 20px;
+}
+
+.service-card h4 {
+    color: #103f63;
+    font-weight: 700;
+}
+
+/* ========================================
+   PROJECTS SECTION
+======================================== */
+
+.projects-section {
+    background-color: #f4f6f9;
+}
+
+.project-card {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.10);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.project-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.project-card .card-body {
+    padding: 22px;
+}
+
+.project-card h4 {
+    color: #103f63;
+    font-weight: 700;
+}
+
+/* ========================================
+   COMMERCIAL PROJECTS PAGE
+======================================== */
+
+.commercial-projects {
+    background-color: #f4f6f9;
+    padding: 65px 0;
+}
+
+.commercial-projects h1 {
+    color: #103f63;
+    text-align: center;
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.commercial-projects .subtitle {
+    color: #777;
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+/* Commercial project image cards */
+
+.commercial-project-card {
+    background: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 45px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.10);
+    transition: 0.3s;
+}
+
+.commercial-project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.commercial-project-card img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.commercial-project-card h3 {
+    color: #103f63;
+    text-align: center;
+    font-size: 27px;
+    font-weight: 700;
+    padding: 25px 15px;
+    margin: 0;
+}
+
+/* Gallery layout */
+
 .commercial-gallery {
-    margin-top: 35px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
 }
 
 .commercial-gallery img {
     width: 100%;
-    height: 280px;
+    height: 350px;
     object-fit: cover;
     border-radius: 12px;
-    box-shadow: 0 5px 18px rgba(0,0,0,0.12);
-    transition: transform 0.3s ease;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
 }
 
-.commercial-gallery img:hover {
-    transform: scale(1.02);
+/* ========================================
+   CONTACT SECTION
+======================================== */
+
+.contact-section {
+    background-color: #ffffff;
 }
 
-.gallery-caption {
+.contact-section form {
+    background: #f4f6f9;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.contact-section .form-control {
+    padding: 14px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.contact-section .form-control:focus {
+    border-color: #103f63;
+    box-shadow: 0 0 5px rgba(16,63,99,0.2);
+}
+
+.contact-section button {
+    padding: 13px 30px;
     font-weight: 600;
-    color: #073b63;
-    margin-top: 12px;
-    text-align: center;
 }
 
+/* ========================================
+   FOOTER
+======================================== */
 
+footer {
+    background-color: #102d45 !important;
+    color: #ffffff;
+    padding: 40px 0 !important;
+}
+
+footer h5 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+footer p {
+    font-size: 15px;
+    color: #eeeeee;
+}
+
+footer hr {
+    border-color: rgba(255,255,255,0.3);
+}
+
+/* ========================================
+   WHATSAPP FLOATING BUTTON
+======================================== */
+
+.whatsapp-button {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 65px;
+    height: 65px;
+    background-color: #20c968;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    z-index: 9999;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.25);
+    transition: 0.3s;
+}
+
+.whatsapp-button:hover {
+    background-color: #159e50;
+    color: #ffffff;
+    transform: scale(1.1);
+}
+
+/* ========================================
+   BUTTONS
+======================================== */
+
+.btn-warning {
+    background-color: #f0a500;
+    border-color: #f0a500;
+    color: #ffffff;
+}
+
+.btn-warning:hover {
+    background-color: #d99400;
+    border-color: #d99400;
+    color: #ffffff;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN - TABLETS
+======================================== */
+
+@media (max-width: 991px) {
+
+    .hero-section {
+        min-height: 60vh;
+        padding: 60px 20px;
+    }
+
+    .hero-section h1 {
+        font-size: 38px;
+    }
+
+    .commercial-projects h1 {
+        font-size: 32px;
+    }
+
+    .commercial-project-card img {
+        height: 380px;
+    }
+
+    .navbar-nav {
+        padding-top: 15px;
+    }
+}
+
+/* ========================================
+   RESPONSIVE DESIGN - MOBILE
+======================================== */
+
+@media (max-width: 767px) {
+
+    section {
+        padding: 45px 0;
+    }
+
+    .navbar {
+        padding: 12px 15px;
+    }
+
+    .navbar-brand img {
+        width: 90px;
+    }
+
+    .hero-section {
+        min-height: 65vh;
+        padding: 50px 15px;
+        background-position: center;
+    }
+
+    .hero-section h1 {
+        font-size: 32px;
+        line-height: 1.3;
+    }
+
+    .hero-section p {
+        font-size: 17px;
+    }
+
+    section h2 {
+        font-size: 28px;
+    }
+
+    .section-description {
+        font-size: 16px;
+        padding: 0 15px;
+    }
+
+    .project-card img {
+        height: 230px;
+    }
+
+    .commercial-projects {
+        padding: 45px 15px;
+    }
+
+    .commercial-projects h1 {
+        font-size: 29px;
+        line-height: 1.3;
+    }
+
+    .commercial-projects .subtitle {
+        font-size: 17px;
+        margin-bottom: 35px;
+    }
+
+    .commercial-project-card {
+        margin-bottom: 35px;
+    }
+
+    .commercial-project-card img {
+        height: 300px;
+    }
+
+    .commercial-project-card h3 {
+        font-size: 22px;
+        padding: 20px 12px;
+    }
+
+    .commercial-gallery {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .commercial-gallery img {
+        height: 280px;
+    }
+
+    .contact-section form {
+        padding: 20px;
+    }
+
+    footer {
+        text-align: center;
+    }
+
+    .whatsapp-button {
+        width: 60px;
+        height: 60px;
+        right: 18px;
+        bottom: 18px;
+        font-size: 28px;
+    }
+}
+
+/* ========================================
+   SMALL MOBILE SCREENS
+======================================== */
+
+@media (max-width: 400px) {
+
+    .hero-section h1 {
+        font-size: 27px;
+    }
+
+    .commercial-projects h1 {
+        font-size: 25px;
+    }
+
+    .commercial-project-card img {
+        height: 250px;
+    }
+
+    .commercial-project-card h3 {
+        font-size: 19px;
+    }
+}
