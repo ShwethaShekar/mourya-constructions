@@ -12,7 +12,7 @@
 
     <title>Mourya Constructions | Building Homes. Building Trust.</title>
 
-    <meta name="description" content="Mourya Constructions - Quality residential and commercial construction. Building Homes. Building Trust.">
+    <meta name="description" content="Mourya Constructions - Quality residential and commercial construction services. Building Homes. Building Trust.">
 
     <!-- Bootstrap CSS -->
 
@@ -26,21 +26,31 @@
 
         :root {
 
-            --primary: #073b63;
+            --primary: #103f63;
 
-            --dark: #17212b;
+            --secondary: #1d6592;
 
-            --accent: #f5a623;
+            --dark: #17232e;
 
-            --light: #f5f7fa;
+            --light: #f4f7fa;
+
+            --gold: #f5b52e;
+
+        }
+
+        * {
+
+            margin: 0;
+
+            padding: 0;
+
+            box-sizing: border-box;
 
         }
 
         html {
 
             scroll-behavior: smooth;
-
-            scroll-padding-top: 85px;
 
         }
 
@@ -50,27 +60,27 @@
 
             color: #333;
 
-            margin: 0;
+            background: #fff;
 
         }
 
-        /* NAVIGATION */
+        /* NAVBAR */
 
         .navbar {
 
-            background: white;
+            background: #fff;
 
-            box-shadow: 0 2px 12px rgba(0,0,0,.1);
+            padding: 12px 0;
+
+            box-shadow: 0 3px 15px rgba(0,0,0,0.10);
 
         }
 
-        .site-logo {
+        .navbar-brand img {
 
-            height: 75px;
+            width: 125px;
 
-            width: auto;
-
-            max-width: 210px;
+            height: 125px;
 
             object-fit: contain;
 
@@ -78,25 +88,33 @@
 
         .navbar-nav .nav-link {
 
-            color: #222;
+            color: var(--primary);
 
             font-weight: 600;
 
-            margin: 0 8px;
+            margin: 0 10px;
 
         }
 
         .navbar-nav .nav-link:hover {
 
-            color: var(--primary);
+            color: var(--gold);
 
         }
 
-        /* HERO */
+        .navbar-toggler {
 
-        .hero {
+            border: 2px solid #ddd;
 
-            min-height: 600px;
+            padding: 10px 14px;
+
+        }
+
+        /* HERO SECTION */
+
+        .hero-section {
+
+            min-height: 75vh;
 
             display: flex;
 
@@ -108,47 +126,75 @@
 
             color: white;
 
-            padding: 100px 15px;
+            padding: 100px 20px;
 
             background:
 
                 linear-gradient(
 
-                    rgba(5,25,45,.78),
+                    rgba(5, 35, 60, 0.82),
 
-                    rgba(5,25,45,.78)
+                    rgba(5, 35, 60, 0.82)
 
                 ),
 
-                linear-gradient(135deg, #164c73, #101820);
+                linear-gradient(135deg, #123e5d, #2576a3);
 
         }
 
-        .hero h1 {
+        .hero-section h1 {
 
-            font-size: clamp(2.2rem, 6vw, 4rem);
+            font-size: clamp(36px, 5vw, 58px);
 
             font-weight: 800;
 
+            margin-bottom: 20px;
+
         }
 
-        .hero p {
+        .hero-section p {
 
-            font-size: 1.2rem;
+            font-size: 21px;
 
-            margin: 20px 0 30px;
+            margin-bottom: 30px;
+
+        }
+
+        .btn-gold {
+
+            background: var(--gold);
+
+            color: #17232e;
+
+            border: none;
+
+            padding: 14px 30px;
+
+            font-weight: bold;
+
+            border-radius: 5px;
+
+        }
+
+        .btn-gold:hover {
+
+            background: #e4a21b;
+
+            color: #17232e;
 
         }
 
         /* GENERAL SECTIONS */
 
-        .section-padding {
+        section {
 
-            padding: 80px 0;
+            padding: 75px 0;
 
         }
 
         .section-title {
+
+            text-align: center;
 
             color: var(--primary);
 
@@ -160,17 +206,43 @@
 
         .section-subtitle {
 
+            text-align: center;
+
             color: #777;
 
-            margin-bottom: 40px;
+            font-size: 19px;
+
+            margin-bottom: 45px;
 
         }
 
-        .about-section,
+        /* ABOUT */
 
-        .contact-section {
+        .about-section {
 
             background: var(--light);
+
+        }
+
+        .about-section p {
+
+            font-size: 17px;
+
+            line-height: 1.9;
+
+        }
+
+        .about-highlight {
+
+            background: white;
+
+            border-left: 5px solid var(--gold);
+
+            padding: 25px;
+
+            border-radius: 8px;
+
+            box-shadow: 0 5px 20px rgba(0,0,0,0.06);
 
         }
 
@@ -178,25 +250,25 @@
 
         .service-card {
 
-            padding: 35px 20px;
-
-            border-radius: 12px;
-
             background: white;
 
-            box-shadow: 0 5px 20px rgba(0,0,0,.08);
-
-            height: 100%;
+            padding: 35px 25px;
 
             text-align: center;
 
-            transition: .3s;
+            height: 100%;
+
+            border-radius: 12px;
+
+            box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+
+            transition: 0.3s;
 
         }
 
         .service-card:hover {
 
-            transform: translateY(-7px);
+            transform: translateY(-8px);
 
         }
 
@@ -204,129 +276,139 @@
 
             font-size: 45px;
 
-            color: var(--primary);
+            color: var(--secondary);
 
             margin-bottom: 20px;
 
         }
 
-        /* ABOUT */
-
-        .about-icon {
-
-            font-size: 24px;
+        .service-card h4 {
 
             color: var(--primary);
 
-            margin-right: 10px;
-
-        }
-
-        /* PROJECT CARDS */
-
-        .project-card {
-
-            background: white;
-
-            border-radius: 12px;
-
-            padding: 35px 20px;
-
-            box-shadow: 0 5px 20px rgba(0,0,0,.08);
-
-            height: 100%;
-
-            text-align: center;
-
-        }
-
-        .project-card i {
-
-            font-size: 45px;
-
-            color: var(--primary);
-
-        }
-
-        /* COMMERCIAL PROJECT GALLERY */
-
-        .commercial-gallery {
-
-            margin-top: 60px;
-
-        }
-
-        .commercial-gallery img {
-
-            width: 100%;
-
-            height: 300px;
-
-            object-fit: cover;
-
-            border-radius: 12px;
-
-            box-shadow: 0 5px 18px rgba(0,0,0,.12);
-
-            transition: transform .3s ease;
-
-        }
-
-        .commercial-gallery img:hover {
-
-            transform: scale(1.02);
-
-        }
-
-        .gallery-caption {
-
-            font-weight: 600;
-
-            color: var(--primary);
-
-            margin-top: 14px;
-
-            text-align: center;
-
-        }
-
-        /* CONTACT */
-
-        .contact-box {
-
-            background: white;
-
-            padding: 35px;
-
-            border-radius: 12px;
-
-            box-shadow: 0 5px 25px rgba(0,0,0,.08);
-
-        }
-
-        .form-control {
-
-            padding: 13px;
+            font-weight: bold;
 
             margin-bottom: 15px;
 
         }
 
-        .btn-warning {
+        /* PROJECTS */
 
-            background: var(--accent);
+        .projects-section {
 
-            border: none;
-
-            padding: 12px 28px;
-
-            font-weight: 700;
+            background: var(--light);
 
         }
 
-        .btn-warning:hover {
+        .project-card {
 
-            background: #e49716;
+            background: white;
+
+            border-radius: 15px;
+
+            overflow: hidden;
+
+            height: 100%;
+
+            box-shadow: 0 8px 25px rgba(0,0,0,0.10);
+
+            transition: 0.3s;
+
+        }
+
+        .project-card:hover {
+
+            transform: translateY(-6px);
+
+        }
+
+        .project-card img {
+
+            width: 100%;
+
+            height: 320px;
+
+            object-fit: cover;
+
+            display: block;
+
+        }
+
+        .project-card h4 {
+
+            padding: 20px;
+
+            color: var(--primary);
+
+            text-align: center;
+
+            font-size: 20px;
+
+            font-weight: bold;
+
+            margin: 0;
+
+        }
+
+        /* CONTACT */
+
+        .contact-section {
+
+            background: white;
+
+        }
+
+        .contact-info {
+
+            background: var(--primary);
+
+            color: white;
+
+            padding: 35px;
+
+            border-radius: 12px;
+
+            height: 100%;
+
+        }
+
+        .contact-info h3 {
+
+            margin-bottom: 25px;
+
+        }
+
+        .contact-info p {
+
+            margin-bottom: 20px;
+
+            font-size: 17px;
+
+        }
+
+        .contact-info i {
+
+            color: var(--gold);
+
+            margin-right: 12px;
+
+        }
+
+        .contact-form {
+
+            background: var(--light);
+
+            padding: 30px;
+
+            border-radius: 12px;
+
+        }
+
+        .contact-form .form-control {
+
+            padding: 14px;
+
+            margin-bottom: 18px;
 
         }
 
@@ -334,41 +416,27 @@
 
         footer {
 
-            background: var(--dark);
+            background: #17232e;
 
             color: white;
 
-        }
-
-        .footer-logo {
-
-            max-width: 180px;
-
-            height: auto;
-
-            background: white;
-
-            border-radius: 6px;
-
-            padding: 5px;
-
-            margin-bottom: 15px;
+            padding: 35px 0;
 
         }
 
-        /* WHATSAPP BUTTON */
+        /* WHATSAPP */
 
-        .whatsapp-btn {
+        .whatsapp-button {
 
             position: fixed;
 
-            bottom: 22px;
+            bottom: 25px;
 
-            right: 22px;
+            right: 25px;
 
-            width: 58px;
+            width: 60px;
 
-            height: 58px;
+            height: 60px;
 
             background: #25d366;
 
@@ -378,21 +446,21 @@
 
             display: flex;
 
-            justify-content: center;
-
             align-items: center;
 
-            font-size: 30px;
+            justify-content: center;
+
+            font-size: 32px;
 
             text-decoration: none;
 
-            z-index: 1000;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.25);
 
-            box-shadow: 0 4px 12px rgba(0,0,0,.25);
+            z-index: 1000;
 
         }
 
-        .whatsapp-btn:hover {
+        .whatsapp-button:hover {
 
             background: #1da851;
 
@@ -400,33 +468,59 @@
 
         }
 
-        /* MOBILE RESPONSIVE */
+        /* MOBILE RESPONSIVENESS */
 
-        @media(max-width: 768px) {
+        @media (max-width: 768px) {
 
-            .hero {
+            .navbar-brand img {
 
-                min-height: 480px;
+                width: 105px;
 
-            }
-
-            .site-logo {
-
-                height: 60px;
-
-                max-width: 170px;
+                height: 105px;
 
             }
 
-            .contact-box {
+            .hero-section {
 
-                padding: 22px;
+                min-height: 60vh;
+
+                padding: 75px 20px;
 
             }
 
-            .commercial-gallery img {
+            .hero-section h1 {
 
-                height: 260px;
+                font-size: 36px;
+
+            }
+
+            .hero-section p {
+
+                font-size: 17px;
+
+            }
+
+            section {
+
+                padding: 55px 0;
+
+            }
+
+            .project-card img {
+
+                height: 280px;
+
+            }
+
+            .section-subtitle {
+
+                font-size: 17px;
+
+            }
+
+            .contact-info {
+
+                margin-bottom: 25px;
 
             }
 
@@ -438,43 +532,35 @@
 
 <body>
 
-<!-- ================================= -->
+<!-- NAVIGATION BAR -->
 
-<!-- NAVIGATION -->
-
-<!-- ================================= -->
-
-<nav class="navbar navbar-expand-lg navbar-light sticky-top">
+<nav class="navbar navbar-expand-lg sticky-top">
 
     <div class="container">
 
         <a class="navbar-brand" href="#home">
 
-            <img
+            <img src="./1000105447.png"
 
-                src="1000105447.png"
-
-                alt="Mourya Constructions Logo"
-
-                class="site-logo">
+                 alt="Mourya Constructions Logo">
 
         </a>
 
-        <button
+        <button class="navbar-toggler"
 
-            class="navbar-toggler"
+                type="button"
 
-            type="button"
+                data-bs-toggle="collapse"
 
-            data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar"
 
-            data-bs-target="#navbarMenu">
+                aria-label="Toggle navigation">
 
             <span class="navbar-toggler-icon"></span>
 
         </button>
 
-        <div class="collapse navbar-collapse" id="navbarMenu">
+        <div class="collapse navbar-collapse" id="mainNavbar">
 
             <ul class="navbar-nav ms-auto">
 
@@ -516,37 +602,29 @@
 
 </nav>
 
-<!-- ================================= -->
+<!-- HERO SECTION -->
 
-<!-- HOME SECTION -->
-
-<!-- ================================= -->
-
-<section class="hero" id="home">
+<section class="hero-section" id="home">
 
     <div class="container">
 
-        <h1>Welcome to Mourya Constructions</h1>
+        <h1>
+
+            Building Homes.<br>
+
+            Building Trust.
+
+        </h1>
 
         <p>
 
-            Building Homes. Building Trust.
-
-            <br>
-
-            Your Vision, Our Commitment.
+            Quality Construction. Reliable Service. Lasting Relationships.
 
         </p>
 
-        <a href="#contact" class="btn btn-warning btn-lg">
+        <a href="#contact" class="btn btn-gold btn-lg">
 
-            Get a Free Enquiry
-
-        </a>
-
-        <a href="#services" class="btn btn-outline-light btn-lg ms-2">
-
-            Our Services
+            Get in Touch
 
         </a>
 
@@ -554,97 +632,63 @@
 
 </section>
 
-<!-- ================================= -->
-
 <!-- ABOUT SECTION -->
 
-<!-- ================================= -->
-
-<section class="section-padding about-section" id="about">
+<section class="about-section" id="about">
 
     <div class="container">
 
+        <h2 class="section-title">About Mourya Constructions</h2>
+
+        <p class="section-subtitle">
+
+            Creating strong foundations and building better futures.
+
+        </p>
+
         <div class="row align-items-center">
 
-            <div class="col-lg-6 mb-4">
-
-                <h2 class="section-title">
-
-                    About Mourya Constructions
-
-                </h2>
+            <div class="col-lg-7">
 
                 <p>
 
-                    Welcome to Mourya Constructions.
+                    Welcome to Mourya Constructions. We are committed
 
-                    We are committed to helping turn your
+                    to delivering quality construction solutions with
 
-                    construction vision into reality.
+                    a focus on reliability, workmanship and customer
+
+                    satisfaction.
 
                 </p>
 
                 <p>
 
-                    Our focus is on quality, careful planning,
+                    From residential buildings to commercial projects,
 
-                    professional workmanship and customer satisfaction.
+                    our aim is to transform ideas into well-built spaces
 
-                </p>
-
-                <p>
-
-                    Building Homes. Building Trust.
+                    through careful planning and quality execution.
 
                 </p>
-
-                <a href="#contact" class="btn btn-warning">
-
-                    Contact Us
-
-                </a>
 
             </div>
 
-            <div class="col-lg-6">
+            <div class="col-lg-5">
 
-                <div class="p-4 bg-white rounded shadow-sm">
+                <div class="about-highlight">
 
-                    <h4 class="section-title">
+                    <h4 class="text-primary">
 
-                        Why Choose Us?
+                        Our Commitment
 
                     </h4>
 
-                    <p>
+                    <p class="mb-0">
 
-                        <i class="bi bi-check-circle-fill about-icon"></i>
+                        Building Homes. Building Trust. Delivering
 
-                        Focus on Quality
-
-                    </p>
-
-                    <p>
-
-                        <i class="bi bi-check-circle-fill about-icon"></i>
-
-                        Customer Satisfaction
-
-                    </p>
-
-                    <p>
-
-                        <i class="bi bi-check-circle-fill about-icon"></i>
-
-                        Professional Approach
-
-                    </p>
-
-                    <p>
-
-                        <i class="bi bi-check-circle-fill about-icon"></i>
-
-                        Commitment to Trust
+                        quality that stands the test of time.
 
                     </p>
 
@@ -658,47 +702,35 @@
 
 </section>
 
-<!-- ================================= -->
-
 <!-- SERVICES SECTION -->
 
-<!-- ================================= -->
-
-<section class="section-padding" id="services">
+<section id="services">
 
     <div class="container">
 
-        <div class="text-center">
+        <h2 class="section-title">Our Services</h2>
 
-            <h2 class="section-title">
+        <p class="section-subtitle">
 
-                Our Services
+            Construction solutions for every requirement.
 
-            </h2>
-
-            <p class="section-subtitle">
-
-                Construction solutions for your requirements.
-
-            </p>
-
-        </div>
+        </p>
 
         <div class="row g-4">
 
-            <div class="col-md-4">
+            <div class="col-md-6 col-lg-4">
 
                 <div class="service-card">
 
-                    <i class="bi bi-house-fill"></i>
+                    <i class="bi bi-house-door"></i>
 
                     <h4>Residential Construction</h4>
 
                     <p>
 
-                        Construction solutions for residential
+                        Quality construction solutions for homes
 
-                        building requirements.
+                        designed around your needs.
 
                     </p>
 
@@ -706,19 +738,19 @@
 
             </div>
 
-            <div class="col-md-4">
+            <div class="col-md-6 col-lg-4">
 
                 <div class="service-card">
 
-                    <i class="bi bi-buildings-fill"></i>
+                    <i class="bi bi-building"></i>
 
-                    <h4>Commercial Construction</h4>
+                    <h4>Commercial Projects</h4>
 
                     <p>
 
-                        Construction solutions for commercial
+                        Professional construction solutions for
 
-                        building requirements.
+                        commercial buildings and business spaces.
 
                     </p>
 
@@ -726,19 +758,19 @@
 
             </div>
 
-            <div class="col-md-4">
+            <div class="col-md-6 col-lg-4">
 
                 <div class="service-card">
 
                     <i class="bi bi-tools"></i>
 
-                    <h4>Renovation</h4>
+                    <h4>Renovation & Development</h4>
 
                     <p>
 
-                        Renovation and improvement solutions
+                        Building improvements and renovation
 
-                        for existing properties.
+                        solutions to transform existing spaces.
 
                     </p>
 
@@ -751,192 +783,98 @@
     </div>
 
 </section>
-
-<!-- ================================= -->
 
 <!-- PROJECTS SECTION -->
 
-<!-- ================================= -->
-
-<section class="section-padding about-section" id="projects">
+<section class="projects-section" id="projects">
 
     <div class="container">
 
-        <div class="text-center">
+        <h2 class="section-title">Our Projects</h2>
 
-            <h2 class="section-title">
+        <p class="section-subtitle">
 
-                Our Projects
+            A glimpse of our construction work.
 
-            </h2>
+        </p>
 
-            <p class="section-subtitle">
+        <!-- COMMERCIAL PROJECTS -->
 
-                Quality Construction. Beautiful Results.
+        <h3 class="text-center text-primary fw-bold mb-4">
 
-            </p>
+            Commercial Projects
 
-        </div>
+        </h3>
 
-        <!-- PROJECT CATEGORIES -->
+        <p class="section-subtitle">
+
+            A glimpse of our commercial construction work.
+
+        </p>
 
         <div class="row g-4">
 
-            <!-- RESIDENTIAL -->
+            <!-- IMAGE 1 -->
 
-            <div class="col-md-4">
-
-                <div class="project-card">
-
-                    <i class="bi bi-house-door-fill"></i>
-
-                    <h5 class="mt-3">
-
-                        Residential Projects
-
-                    </h5>
-
-                    <p>
-
-                        Homes designed around your requirements.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-            <!-- COMMERCIAL -->
-
-            <div class="col-md-4">
+            <div class="col-md-6 col-lg-4">
 
                 <div class="project-card">
-
-                    <i class="bi bi-buildings-fill"></i>
-
-                    <h5 class="mt-3">
-
-                        Commercial Projects
-
-                    </h5>
-
-                    <p>
-
-                        Modern commercial buildings
-
-                        built with quality and care.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-            <!-- CUSTOM -->
-
-            <div class="col-md-4">
-
-                <div class="project-card">
-
-                    <i class="bi bi-hammer"></i>
-
-                    <h5 class="mt-3">
-
-                        Custom Projects
-
-                    </h5>
-
-                    <p>
-
-                        Construction solutions based on your vision.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-        <!-- COMMERCIAL PROJECT GALLERY -->
-
-        <div class="commercial-gallery">
-
-            <div class="text-center mb-4">
-
-                <h3 class="section-title">
-
-                    Our Commercial Building Project
-
-                </h3>
-
-                <p class="section-subtitle">
-
-                    A glimpse of our commercial construction work.
-
-                </p>
-
-            </div>
-
-            <div class="row g-4">
-
-                <!-- PHOTO 1 -->
-
-                <div class="col-md-4">
 
                     <img
 
-                        src="commercial-project-1.jpeg"
+                        src="./8BE8B718-018A-49AE-BDB8-D01FF643EA52.png"
 
-                        alt="Mourya Constructions commercial building exterior"
+                        alt="Mourya Constructions commercial building exterior">
 
-                        loading="lazy">
-
-                    <p class="gallery-caption">
+                    <h4>
 
                         Commercial Building - Exterior View
 
-                    </p>
+                    </h4>
 
                 </div>
 
-                <!-- PHOTO 2 -->
+            </div>
 
-                <div class="col-md-4">
+            <!-- IMAGE 2 -->
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="project-card">
 
                     <img
 
-                        src="commercial-project-2.jpeg"
+                        src="./6cd10f7d-c63b-4459-96ef-f0ec69ae9b7e.jpeg"
 
-                        alt="Commercial building main entrance"
+                        alt="Commercial building main entrance">
 
-                        loading="lazy">
+                    <h4>
 
-                    <p class="gallery-caption">
+                        Commercial Building - Main Entrance
 
-                        Main Entrance View
-
-                    </p>
+                    </h4>
 
                 </div>
 
-                <!-- PHOTO 3 -->
+            </div>
 
-                <div class="col-md-4">
+            <!-- IMAGE 3 -->
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="project-card">
 
                     <img
 
-                        src="commercial-project-3.jpeg"
+                        src="./21098ce5-9095-4b23-b1c4-a6d4ea8ed00d.jpeg"
 
-                        alt="Commercial building side view"
+                        alt="Commercial building side elevation">
 
-                        loading="lazy">
+                    <h4>
 
-                    <p class="gallery-caption">
+                        Commercial Building - Side View
 
-                        Building Side View
-
-                    </p>
+                    </h4>
 
                 </div>
 
@@ -948,37 +886,73 @@
 
 </section>
 
-<!-- ================================= -->
-
 <!-- CONTACT SECTION -->
 
-<!-- ================================= -->
-
-<section class="section-padding contact-section" id="contact">
+<section class="contact-section" id="contact">
 
     <div class="container">
 
-        <div class="text-center">
+        <h2 class="section-title">Contact Us</h2>
 
-            <h2 class="section-title">
+        <p class="section-subtitle">
 
-                Contact Us
+            Let's discuss your next construction project.
 
-            </h2>
+        </p>
 
-            <p class="section-subtitle">
+        <div class="row g-4">
 
-                Tell us about your construction project.
+            <!-- CONTACT DETAILS -->
 
-            </p>
+            <div class="col-lg-5">
 
-        </div>
+                <div class="contact-info">
 
-        <div class="row justify-content-center">
+                    <h3>Get in Touch</h3>
 
-            <div class="col-lg-8">
+                    <p>
 
-                <div class="contact-box">
+                        <i class="bi bi-telephone-fill"></i>
+
+                        9611822815
+
+                    </p>
+
+                    <p>
+
+                        <i class="bi bi-envelope-fill"></i>
+
+                        mauryaconstructions@gmail.com
+
+                    </p>
+
+                    <p>
+
+                        <i class="bi bi-building"></i>
+
+                        Mourya Constructions
+
+                    </p>
+
+                    <p class="mt-4">
+
+                        Have a construction project in mind?
+
+                        Contact us today. We would be happy to
+
+                        discuss your requirements.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- ENQUIRY FORM -->
+
+            <div class="col-lg-7">
+
+                <div class="contact-form">
 
                     <form id="enquiryForm">
 
@@ -1052,9 +1026,7 @@
 
                                     type="submit"
 
-                                    class="btn btn-warning">
-
-                                    <i class="bi bi-whatsapp"></i>
+                                    class="btn btn-warning btn-lg">
 
                                     Send Enquiry
 
@@ -1076,27 +1048,15 @@
 
 </section>
 
-<!-- ================================= -->
-
 <!-- FOOTER -->
 
-<!-- ================================= -->
-
-<footer class="py-4">
+<footer class="bg-dark text-white py-4">
 
     <div class="container">
 
-        <div class="row align-items-center">
+        <div class="row">
 
             <div class="col-md-6">
-
-                <img
-
-                    src="1000105447.png"
-
-                    alt="Mourya Constructions Logo"
-
-                    class="footer-logo">
 
                 <h5>
 
@@ -1112,35 +1072,23 @@
 
             </div>
 
-            <div class="col-md-6 text-md-end mt-4 mt-md-0">
+            <div class="col-md-6 text-md-end mt-3 mt-md-0">
 
-                <p class="mb-2">
+                <p class="mb-1">
 
-                    <i class="bi bi-telephone-fill"></i>
+                    <i class="bi bi-telephone"></i>
 
                     9611822815
 
                 </p>
 
-                <p class="mb-2">
+                <p class="mb-0">
 
-                    <i class="bi bi-envelope-fill"></i>
+                    <i class="bi bi-envelope"></i>
 
                     mauryaconstructions@gmail.com
 
                 </p>
-
-                <a
-
-                    href="https://wa.me/919611822815"
-
-                    class="text-white text-decoration-none">
-
-                    <i class="bi bi-whatsapp"></i>
-
-                    WhatsApp Us
-
-                </a>
 
             </div>
 
@@ -1158,11 +1106,7 @@
 
 </footer>
 
-<!-- ================================= -->
-
-<!-- FLOATING WHATSAPP BUTTON -->
-
-<!-- ================================= -->
+<!-- WHATSAPP BUTTON -->
 
 <a
 
@@ -1170,77 +1114,55 @@
 
     target="_blank"
 
-    rel="noopener"
+    rel="noopener noreferrer"
 
-    class="whatsapp-btn"
+    class="whatsapp-button"
 
-    aria-label="Contact us on WhatsApp">
+    aria-label="Chat with us on WhatsApp">
 
     <i class="bi bi-whatsapp"></i>
 
 </a>
 
-<!-- ================================= -->
-
 <!-- JAVASCRIPT -->
-
-<!-- ================================= -->
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 <script>
 
-    // WHATSAPP ENQUIRY FORM
+    // ENQUIRY FORM
 
-    document.getElementById("enquiryForm")
+    document.getElementById("enquiryForm").addEventListener("submit", function(event) {
 
-    .addEventListener("submit", function(e) {
+        event.preventDefault();
 
-        e.preventDefault();
+        const name = document.getElementById("name").value;
 
-        const name =
+        const phone = document.getElementById("phone").value;
 
-            document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value;
 
-        const phone =
+        const message = document.getElementById("message").value;
 
-            document.getElementById("phone").value.trim();
+        const subject = encodeURIComponent("New Construction Enquiry");
 
-        const email =
-
-            document.getElementById("email").value.trim();
-
-        const message =
-
-            document.getElementById("message").value.trim();
-
-        if (!name || !phone || !message) {
-
-            alert("Please fill in all required fields.");
-
-            return;
-
-        }
-
-        const enquiryText =
-
-            "New Construction Enquiry\n\n" +
+        const body = encodeURIComponent(
 
             "Name: " + name + "\n" +
 
             "Phone: " + phone + "\n" +
 
-            "Email: " + email + "\n" +
+            "Email: " + email + "\n\n" +
 
-            "Project Details: " + message;
+            "Project Details:\n" + message
 
-        const whatsappURL =
+        );
 
-            "https://wa.me/919611822815?text=" +
+        window.location.href =
 
-            encodeURIComponent(enquiryText);
+            "mailto:mauryaconstructions@gmail.com?subject=" +
 
-        window.open(whatsappURL, "_blank");
+            subject + "&body=" + body;
 
     });
 
