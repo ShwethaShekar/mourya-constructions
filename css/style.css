@@ -26,3 +26,29 @@
     display: flex;
     align-items: center;
 }
+
+.commercial-gallery {
+    margin-top: 35px;
+}
+
+.commercial-gallery img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.12);
+    transition: transform 0.3s ease;
+}
+
+.commercial-gallery img:hover {
+    transform: scale(1.02);
+}
+
+.gallery-caption {
+    font-weight: 600;
+    color: #073b63;
+    margin-top: 12px;
+    text-align: center;
+}
+
+
